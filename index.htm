@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GM Car Show</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* box-sizing reset */
+    html { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: inherit; }
+
+    /* Base styles */
+    body {
+      margin: 0;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #e0f0f8;
+      font-family: sans-serif;
+    }
+    h1 {
+      margin: 0 0 1rem;
+      font-size: 2.15rem;
+      line-height: 1.18;
+      color: #333;
+      text-align: center;
+    }
+
+    /* Action buttons under the title */
+    .action-buttons {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      font-size: 1rem;
+      font-weight: bold;
+      color: #fff;
+      background-color: #007bff;
+      border: none;
+      border-radius: 0.5rem;
+      text-decoration: none;
+      text-align: center; /* center button text */
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+    .btn:hover { background-color: #0056b3; }
+    .btn-secondary {
+      background-color: #28a745;
+      text-align: center; /* ensure secondary button text is centered */
+    }
+    .btn-secondary:hover {
+      background-color: #218838;
+    }
+
+    .contact-email {
+      margin: 0 0 1.25rem;
+      font-size: 1rem;
+      text-align: center;
+      color: #333;
+    }
+    .contact-email a {
+      color: #007bff;
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .contact-email a:hover {
+      text-decoration: underline;
+    }
+
+    /* Images */
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin-bottom: 1.5rem;
+      border-radius: 0.5rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Sponsorship section */
+    #sponsorship {
+      width: 100%;
+      max-width: 600px;
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    #sponsorship h2 {
+      margin: 0 0 1rem;
+      font-size: 1.75rem;
+      color: #333;
+    }
+    #sponsorship img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto 1rem;
+      border-radius: 0.5rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Motto infographic (now last) */
+    .motto {
+      width: 100%;
+      max-width: 600px;
+      background: #fff;
+      border-left: 4px solid #007bff;
+      padding: 1rem 1.5rem;
+      margin-top: 1.5rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .motto p {
+      margin: 0 0 0.5rem;
+      font-size: 1.25rem;
+      line-height: 1.4;
+      color: #333;
+      font-style: italic;
+    }
+    .motto .attribution {
+      margin: 0;
+      font-size: 1rem;
+      color: #555;
+      font-weight: bold;
+    }
+    .motto a {
+      color: #007bff;
+      text-decoration: none;
+    }
+    .motto a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 600px) {
+      body {
+        justify-content: flex-start;
+        padding-top: 0.5rem;
+      }
+      h1 {
+        font-size: clamp(0.9rem, 3.8vw, 1.2rem);
+        line-height: 1.22;
+        max-width: 100%;
+        padding: 0 0.25rem;
+        margin-bottom: 0.65rem;
+      }
+      .action-buttons {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+      }
+      .btn {
+        width: 66%;
+        padding: 0.5rem 1rem;
+        text-align: center; /* ensure centered on small screens */
+      }
+      .contact-email {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+        padding: 0 0.5rem;
+      }
+      img {
+        max-height: 60vh;
+      }
+      #sponsorship {
+        max-width: 90%;
+        margin-bottom: 1rem;
+      }
+      #sponsorship h2 {
+        font-size: 1.25rem;
+        margin-bottom: 0.75rem;
+      }
+      #sponsorship img {
+        max-height: 60vh;
+      }
+      .motto {
+        padding: 0.25rem 0.5rem;
+        max-width: 90%;
+        margin-top: 1rem;
+      }
+      .motto p {
+        font-size: 1rem;
+      }
+      .motto .attribution {
+        font-size: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1 id="top">
+    GM Car Show to Benefit<br>
+    Hometown Foundation and<br>
+    Angelman Syndrome Foundation
+  </h1>
+
+  <div class="action-buttons">
+    <a href="https://app.dvforms.net/api/dv/jkk6vd" class="btn">Register Here</a>
+    <a href="#sponsorship" class="btn btn-secondary">Sponsorship Info</a>
+  </div>
+
+  <p class="contact-email">
+    <a href="mailto:gmcarshow@gmail.com">gmcarshow@gmail.com</a>
+  </p>
+
+  <!-- Flyer image -->
+  <img src="carshow-2026.png" alt="GM Car Show">
+
+  <!-- Sponsorship section -->
+  <section id="sponsorship">
+    <h2>Sponsorship Information</h2>
+    <img src="sponsorship.png" alt="2026 GM Car Show Partnership Agreement">
+    <p>Thank you for considering sponsorship! Your support helps us make a difference. Email your completed form to <a href="mailto:JimKubicza@gmail.com">JimKubicza@gmail.com</a>, or <a href="mailto:gmcarshow@gmail.com">gmcarshow@gmail.com</a> with questions.</p>
+  </section>
+
+  <!-- Motto infographic (now last) -->
+  <div class="motto">
+    <p><a href="https://angelman.org" target="_blank" rel="noopener">"I may not speak, but I have a lot to say"</a></p>
+    <p class="attribution">— Angelman Syndrome Motto</p>
+  </div>
+
+  <!-- Back to Top button at bottom -->
+  <a href="#top" class="btn btn-secondary" style="margin:1.5rem 0; text-align: center;">Back to Top</a>
+</body>
+</html>
+
